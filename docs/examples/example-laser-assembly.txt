@@ -1,0 +1,38 @@
+Ultimate Gridfinity · Laser-cut bins
+Stock · 3 mm · tab clearance · 0.2 mm
+
+Parts inventory
+Grid · G labels identify the cut pieces. Use the project layout to orient them.
+B1 · 83.5 × 83.5 × 33 mm · 3 feet
+  Sheet 1 · F base, M1 perimeter wall, M6 perimeter wall, M3 perimeter wall, M4 perimeter wall, M5 perimeter wall, P1 foot, P2 foot, P3 foot, M2 perimeter wall
+  Glue-up jig · G1 base frame, G2 foot locator · provide three 3 mm pins
+B2 · 83.5 × 83.5 × 33 mm · 4 feet
+  Sheet 1 · F base, AR back wall, AV front wall, G left wall, D right wall, Y1 crosswise divider, X1 lengthwise divider, P1 foot, P2 foot, P3 foot, P4 foot
+  Glue-up jig · G1 base frame, G2 foot locator · provide three 3 mm pins
+
+The SVG files in labels are reference maps for identifying parts.
+Cut the bin panels from the files at the root of the ZIP. The optional jigs are in jigs.
+Engrave the blue UG_ENGRAVE paths before cutting the black CUT paths.
+
+Assembly
+B1
+The B1 mark goes on the underside of base panel F. Keep the engraved face on the outside.
+Start with the feet (P1, P2, P3) and the bare base panel F. Use the cut files in jigs.
+Cut G1 and G2 from stock of the same thickness as the base. Dry-fit them together using three 3 mm pins.
+Set G1 on a flat workbench. Seat F with its inner face down, then position G2 on top with the three holes aligned.
+Dry-fit the feet. Apply a thin layer of glue to the centre of each foot and set it in its opening.
+Press the feet flat against F. Lift off G2 and remove the pins once the feet stay in position. Let the glue cure before fitting the walls.
+Dry-fit the walls in the slots of base panel F. Follow the outline in this order: M1, M2, M3, M4, M5, M6.
+Glue the wall edges and tabs.
+
+B2
+The B2 mark goes on the underside of base panel F. Keep the engraved face on the outside.
+Start with the feet (P1, P2, P3, P4) and the bare base panel F. Use the cut files in jigs.
+Cut G1 and G2 from stock of the same thickness as the base. Dry-fit them together using three 3 mm pins.
+Set G1 on a flat workbench. Seat F with its inner face down, then position G2 on top with the three holes aligned.
+Dry-fit the feet. Apply a thin layer of glue to the centre of each foot and set it in its opening.
+Press the feet flat against F. Lift off G2 and remove the pins once the feet stay in position. Let the glue cure before fitting the walls.
+Dry-fit the walls in the slots of base panel F. Fit the back and front walls (AR and AV), then the left and right walls (G and D).
+Glue the wall edges and tabs.
+Fit X1 with the notches facing up, then slot in Y1 with the notches facing down.
+Glue the dividers to the base (X1, Y1).
