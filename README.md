@@ -35,6 +35,8 @@ You can round or chamfer individual corners, add an edge cutout, or import an SV
 
 [Try the three-wrench insert][tools]. The example has 6 mm pockets and finger cutouts. To fit your own tools, trace them from an overhead photo or import an SVG or DXF outline. Check the dimensions against the actual tools, then adjust the depth and clearance.
 
+**Bits and drills stand upright.** Choose **Bit or drill holder** to add rows of holes for 1/4 inch hex shanks, a graduated drill series, or round parts such as batteries. Enter the real size and the clearance is added.
+
 [![A three-wrench organizer with fitted pockets and finger cutouts for lifting each wrench](docs/images/showcase/tool-insert.png)](https://raw.githubusercontent.com/La-Dosette/Ultimate-Gridfinity-Generator/main/docs/images/showcase/tool-insert.png)
 
 ### Add a removable upper tray
