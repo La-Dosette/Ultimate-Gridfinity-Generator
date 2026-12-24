@@ -91,7 +91,7 @@ The editor works on desktop, tablet and phone. **Interface** lets you change the
 
 ---
 
-<sub>The gallery combines screenshots, assembly pages and 3D renders of the example designs. Tools and hardware are shown for scale. AI tools assisted with development.</sub>
+<sub>The gallery combines screenshots, assembly pages and 3D renders of the example designs. Tools and hardware are shown for scale.</sub>
 
 [app]: https://la-dosette.github.io/Ultimate-Gridfinity-Generator/
 [printables]: https://www.printables.com/app/kR9E3Rp-ultimate-gridfinity-grid-bin-tool-insert-designer
