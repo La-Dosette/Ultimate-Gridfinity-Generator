@@ -41,7 +41,7 @@ You can round or chamfer individual corners, add an edge cutout, or import an SV
 
 ### Add a removable upper tray
 
-[Open the two-tier drawer][stacked]. The upper tray rests on one square bin and two rectangular bins. Select a lower bin and choose **Add above** to start another level. Check the supports and the available drawer height before printing.
+[Open the two-tier drawer][stacked]. The upper tray rests on one square bin and two rectangular bins. Select a lower bin and choose **Add above** to start another level. For a bin smaller than the one below, turn on **Stand on a support plate**: the plate prints separately and holds each bin cell by cell. Check the supports and the available drawer height before printing.
 
 [![A removable 4 × 2 tray above three smaller bins on the same grid](docs/images/showcase/two-tiers.png)](https://raw.githubusercontent.com/La-Dosette/Ultimate-Gridfinity-Generator/main/docs/images/showcase/two-tiers.png)
 
