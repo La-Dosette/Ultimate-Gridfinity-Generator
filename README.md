@@ -2,7 +2,7 @@
 
 **[Open the web app ↗][app]** · **[View on Printables ↗][printables]** · [Try the workshop drawer][workshop] · [See the assembly guide](docs/examples/workshop-assembly.pdf)
 
-Design Gridfinity grids, stackable bins and fitted tool inserts around your drawer. Export files for a 3D printer or laser cutter. The app runs in your browser for free, with no account or installation.
+Design Gridfinity grids, stackable bins and fitted tool inserts around your drawer. Export files for a 3D printer or laser cutter. The app runs in your browser for free, with no account or installation. After a first visit it also opens offline.
 
 [![The workshop drawer in exploded view with seven colorful bins, bearings, washers and brass nuts above a 6 × 4 grid](docs/images/showcase/workshop-drawer.png)](https://raw.githubusercontent.com/La-Dosette/Ultimate-Gridfinity-Generator/main/docs/images/showcase/workshop-drawer.png)
 
@@ -13,7 +13,7 @@ Design Gridfinity grids, stackable bins and fitted tool inserts around your draw
 ## Quick start
 
 1. **Pick a starting point.** [Edit the drawer shown above][workshop] or start a new project in **3D printing** or **Laser cutting**. Use **Machine** to select a saved profile or enter your bed or sheet dimensions.
-2. **Measure the drawer.** Use the standard 42 mm pitch or choose **Grid → Exact size** to enter the available width and depth. You can also measure from a photo with the 80 × 80 mm reference plate. Check a dimension with a tape measure before making the whole grid.
+2. **Measure the drawer.** Use the standard 42 mm pitch or choose **Grid → Exact size** to enter the available width and depth. You can also pick a common IKEA drawer from the list, or measure from a photo with the 80 × 80 mm reference plate. Check a dimension with a tape measure before making the whole grid.
 3. **Draw a bin.** Drag across the grid in **Bins**. Use the red X and green Y handles to resize from either side, and the blue Z handle to change the height. Choose **Freeform** to join cells into an L, T or other connected shape.
 4. **Check the fit.** Open **Fabrication** to inspect the assembly, review the parts against your machine and download your files.
 
@@ -45,7 +45,7 @@ You can round or chamfer individual corners, add an edge cutout, or import an SV
 
 [![A removable 4 × 2 tray above three smaller bins on the same grid](docs/images/showcase/two-tiers.png)](https://raw.githubusercontent.com/La-Dosette/Ultimate-Gridfinity-Generator/main/docs/images/showcase/two-tiers.png)
 
-Use **Fill the free space** to propose bins for empty cells. Customize the colors, compartments and finger scoops before exporting.
+Use **Fill the free space** to propose bins for empty cells. Customize the colors, compartments and finger scoops before exporting. A front ramp helps you slide small parts out, and label text can be inlaid flush for a second filament color.
 
 ## 3D printing
 
